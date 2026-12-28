@@ -10,7 +10,7 @@ The system plans which train goes first, which one waits and where they cross on
 |---|---|---|---|
 | Karthikeyan (lead) | Optimizer | [`karthikeyan/`](karthikeyan/) | `karthikeyan` |
 | Indra | Train data and strict-priority method | [`indra/`](indra/) | `indra` |
-| Bhumika | Dashboard | [`bhumika/`](bhumika/) | `bhumika` |
+| Boomika | Dashboard | [`boomika/`](boomika/) | `boomika` |
 | Ashwin | Rule checker, testing and presentation | [`ashwin/`](ashwin/) | `ashwin` |
 
 ## Documents

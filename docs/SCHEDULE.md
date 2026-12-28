@@ -2,7 +2,7 @@
 
 The event is on Tuesday, 12 January 2027. Dates are a plan and can be changed.
 
-| Dates | Karthikeyan | Indra | Bhumika | Ashwin |
+| Dates | Karthikeyan | Indra | Boomika | Ashwin |
 |---|---|---|---|---|
 | 29 Dec | Agree the data format together | Agree the data format together | Agree the data format together | Agree the data format together |
 | 30 Dec - 1 Jan | Two trains, one crossing | Sample data: 5 stations, 8 trains | Time-distance chart | Checker for rules 1 to 3 |

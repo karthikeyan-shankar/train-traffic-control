@@ -1,4 +1,4 @@
-# Bhumika: dashboard
+# Boomika: dashboard
 
 **Delivers:** the screen the judges see.
 
