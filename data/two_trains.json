@@ -1,0 +1,29 @@
+{
+  "name": "2 trains, one crossing",
+  "start_clock": "08:00",
+  "settings": {"safety_gap_min": 3, "max_hold_min": 30},
+  "train_types": {
+    "rajdhani": {"priority": 2, "delay_weight": 8},
+    "express": {"priority": 3, "delay_weight": 5},
+    "passenger": {"priority": 4, "delay_weight": 3},
+    "goods": {"priority": 5, "delay_weight": 1}
+  },
+  "stations": [
+    {"id": "A", "lines": 8},
+    {"id": "B", "lines": 2},
+    {"id": "C", "lines": 3},
+    {"id": "D", "lines": 2},
+    {"id": "E", "lines": 8}
+  ],
+  "sections": [
+    {"id": "A-B", "km": 12, "run_min": {"rajdhani": 8, "express": 9, "passenger": 12, "goods": 18}},
+    {"id": "B-C", "km": 15, "run_min": {"rajdhani": 10, "express": 11, "passenger": 15, "goods": 22}},
+    {"id": "C-D", "km": 10, "run_min": {"rajdhani": 7, "express": 8, "passenger": 10, "goods": 15}},
+    {"id": "D-E", "km": 14, "run_min": {"rajdhani": 9, "express": 10, "passenger": 14, "goods": 21}}
+  ],
+  "trains": [
+    {"id": "E1", "type": "express", "from": "A", "to": "E", "ready_min": 0, "halt_min": {"C": 2}},
+    {"id": "G1", "type": "goods", "from": "E", "to": "A", "ready_min": 0, "halt_min": {}}
+  ],
+  "events": []
+}

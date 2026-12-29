@@ -1,0 +1,23 @@
+{
+  "data": "two_trains.json",
+  "method": "worked by hand",
+  "trains": [
+    {"id": "E1", "stops": [
+      {"station": "A", "arrive": null, "depart": 0},
+      {"station": "B", "arrive": 9, "depart": 9},
+      {"station": "C", "arrive": 20, "depart": 22},
+      {"station": "D", "arrive": 30, "depart": 30},
+      {"station": "E", "arrive": 40, "depart": null}
+    ]},
+    {"id": "G1", "stops": [
+      {"station": "E", "arrive": null, "depart": 0},
+      {"station": "D", "arrive": 21, "depart": 33},
+      {"station": "C", "arrive": 48, "depart": 48},
+      {"station": "B", "arrive": 70, "depart": 70},
+      {"station": "A", "arrive": 88, "depart": null}
+    ]}
+  ],
+  "reasons": [
+    {"train": "G1", "station": "D", "wait_min": 12, "for_train": "E1", "text": "G1 waits 12 min at D so that E1 can pass."}
+  ]
+}
